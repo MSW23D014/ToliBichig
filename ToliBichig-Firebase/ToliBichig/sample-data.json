@@ -1,0 +1,12 @@
+{
+  "words": {
+    "sample_book": {"english":"book","mongolian":"ном","russian":"книга"},
+    "sample_friend": {"english":"friend","mongolian":"найз","russian":"друг"},
+    "sample_hello": {"english":"hello","mongolian":"сайн уу","russian":"привет"},
+    "sample_house": {"english":"house","mongolian":"байшин","russian":"дом"},
+    "sample_water": {"english":"water","mongolian":"ус","russian":"вода"},
+    "sample_school": {"english":"school","mongolian":"сургууль","russian":"школа"},
+    "sample_apple": {"english":"apple","mongolian":"алим","russian":"яблоко"}
+  },
+  "favorites": {"sample_book":true,"sample_friend":true}
+}
